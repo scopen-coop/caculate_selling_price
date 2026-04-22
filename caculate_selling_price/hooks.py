@@ -10,6 +10,21 @@ app_license = "mit"
 
 # required_apps = []
 
+fixtures = [
+	{
+		"dt": "Custom Field",
+		"filters": [
+			[
+				"name",
+				"in",
+				(
+					"Item Group-custom_markup"
+                )
+            ]
+        ]
+    }
+]
+
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [
 # 	{
@@ -145,6 +160,12 @@ app_license = "mit"
 # 		"on_trash": "method"
 # 	}
 # }
+
+doc_events = {
+    "BOM" :{
+        "on_submit" : "caculate_selling_price.doc_event.bom.on_submit"
+    }
+}
 
 # Scheduled Tasks
 # ---------------
